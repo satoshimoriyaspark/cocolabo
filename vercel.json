@@ -2,7 +2,7 @@
   "cleanUrls": true,
   "headers": [
     {
-      "source": "/(.*)",
+      "source": "/((?!(?:index|robot|kwhdanceschool|privacypolicy)(?:\\.html)?/?$).+)",
       "headers": [
         {
           "key": "X-Robots-Tag",
