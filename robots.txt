@@ -1,2 +1,12 @@
 User-agent: *
 Disallow: /
+Allow: /$
+Allow: /index$
+Allow: /index.html$
+Allow: /robot$
+Allow: /robot.html$
+Allow: /kwhdanceschool$
+Allow: /kwhdanceschool.html$
+Allow: /privacypolicy$
+Allow: /privacypolicy.html$
+Allow: /asset-
